@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/microtak/microtak-admin-cli/compare/v0.4.1...v0.4.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump crates flagged by OSV-Scanner ([1c5f60d](https://github.com/microtak/microtak-admin-cli/commit/1c5f60d2345b45fbef6cf8ad94952ccc06078b53))
+
 ## [0.4.1](https://github.com/microtak/microtak-admin-cli/compare/v0.4.0...v0.4.1) (2026-11-03)
 
 
