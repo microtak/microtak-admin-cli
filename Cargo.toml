@@ -24,8 +24,10 @@ time = { version = "0.3", features = ["formatting"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 
 [dev-dependencies]
-# Only to inspect generated handouts in tests.
-lopdf = "0.45"
+# Only to inspect generated handouts in tests. Default features off: they
+# pull in chrono (unmaintained, RUSTSEC-2026-0543) and rayon, neither of
+# which parsing a PDF in a test needs.
+lopdf = { version = "0.45", default-features = false }
 # Only for tests/cli.rs, which runs the binary against a real
 # microtak-server App -- the CLI itself only talks to it over HTTP.
 microtak-server = { path = "../microtak-server" }
